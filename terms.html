@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Terms of Service for IDOLZ MEDIA PLAYER">
+  <title>Terms of Service - IDOLZ MEDIA PLAYER</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --black: #09090b;
+      --black-soft: #151519;
+      --red: #d71920;
+      --red-dark: #a60f15;
+      --white: #ffffff;
+      --muted: #c9c7cc;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 100% 0%, rgba(215, 25, 32, 0.18), transparent 32rem),
+        var(--black);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.72;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 9, 11, 0.94);
+      padding: 1.5rem 1rem;
+    }
+
+    .header-inner,
+    main,
+    footer {
+      width: min(920px, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: var(--white);
+      font-size: clamp(1.15rem, 3vw, 1.45rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 0.75rem;
+      height: 2.2rem;
+      border-radius: 0.3rem;
+      background: linear-gradient(180deg, var(--red), #ff4b50);
+      box-shadow: 0 0 1.2rem rgba(215, 25, 32, 0.45);
+    }
+
+    .hero {
+      padding: clamp(3.5rem, 9vw, 7rem) 0 2.5rem;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: #ff6569;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 4.6rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 1.25rem auto 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .meta span {
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 0.45rem 0.85rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .policy-card {
+      margin: 1rem 0 4rem;
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      background: rgba(21, 21, 25, 0.92);
+      box-shadow: 0 1.2rem 4rem rgba(0, 0, 0, 0.28);
+      padding: clamp(1.25rem, 4vw, 3.25rem);
+    }
+
+    .notice {
+      margin: 0 0 2.25rem;
+      border-left: 4px solid var(--red);
+      border-radius: 0.5rem;
+      background: rgba(215, 25, 32, 0.09);
+      padding: 1rem 1.1rem;
+      color: #f1eff2;
+    }
+
+    h2 {
+      margin: 2.6rem 0 0.75rem;
+      color: var(--white);
+      font-size: clamp(1.35rem, 4vw, 1.75rem);
+      line-height: 1.25;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+    }
+
+    p {
+      margin: 0.75rem 0;
+    }
+
+    ul {
+      margin: 0.75rem 0;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin: 0.45rem 0;
+    }
+
+    strong {
+      color: var(--white);
+    }
+
+    a {
+      color: #ff696d;
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .contact-card {
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      background: rgba(255, 255, 255, 0.035);
+      padding: 1rem;
+    }
+
+    .contact-card span {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0 3rem;
+      color: #98959c;
+      text-align: center;
+    }
+
+    @media (max-width: 620px) {
+      .hero {
+        padding-top: 3.25rem;
+      }
+
+      .policy-card {
+        border-radius: 0.9rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="IDOLZ MEDIA PLAYER Terms of Service">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>IDOLZ MEDIA PLAYER</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Legal terms</p>
+      <h1 id="page-title">Terms of Service</h1>
+      <p>
+        These Terms govern your use of IDOLZ MEDIA PLAYER, an Android
+        application developed and published by IDOLZ MEDIA.
+      </p>
+      <div class="meta" aria-label="Document information">
+        <span>Effective date: 23 December 2026</span>
+        <span>Developer: IDOLZ MEDIA</span>
+      </div>
+    </section>
+
+    <article class="policy-card">
+      <p class="notice">
+        Please read these Terms carefully. By installing, accessing or using
+        IDOLZ MEDIA PLAYER, you agree to these Terms. If you do not agree,
+        do not install or use the app.
+      </p>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        These Terms of Service ("Terms") form an agreement between you and
+        IDOLZ MEDIA concerning your use of IDOLZ MEDIA PLAYER. They apply to
+        the Android application, its features, updates and related
+        documentation.
+      </p>
+      <p>
+        You must be legally able to accept these Terms in your jurisdiction.
+        If you are using the app on behalf of another person or organization,
+        you confirm that you have authority to accept these Terms for them.
+      </p>
+
+      <h2>2. App Purpose and Permitted Use</h2>
+      <p>
+        IDOLZ MEDIA PLAYER is an offline Android music and video player
+        designed to access and play media files stored on your device.
+        You may use the app for personal, lawful entertainment and media
+        organization.
+      </p>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Use the app for unlawful, infringing or unauthorized activities.</li>
+        <li>Copy, reverse engineer, decompile, modify or redistribute the app except where applicable law expressly permits it.</li>
+        <li>Interfere with the app, its security, operation or device resources.</li>
+        <li>Use the app to bypass copyright, licensing or access controls.</li>
+        <li>Use the app in a way that violates another person's rights or applicable law.</li>
+      </ul>
+
+      <h2>3. Local Music and Video Playback</h2>
+      <p>
+        The app may access audio and video metadata and files through Android
+        MediaStore, subject to the permissions you grant. Media files remain
+        on your device and are played locally.
+      </p>
+      <p>
+        The app does not provide a music or video streaming library and does
+        not upload your media to IDOLZ MEDIA. Your device, Android version,
+        available storage and media format support may affect playback.
+      </p>
+
+      <h2>4. User Media, Copyright and Ownership</h2>
+      <p>
+        You are responsible for all media files you add, import, edit or
+        play. You must have the legal right to use and play every file.
+        IDOLZ MEDIA does not grant you copyright ownership or a license to
+        third-party media.
+      </p>
+      <p>
+        You must not use the app to distribute copyrighted music or video
+        without permission from the rights holder or another lawful basis.
+        IDOLZ MEDIA may discontinue features or respond to lawful notices
+        where required.
+      </p>
+
+      <h2>5. Equalizer and Audio Features</h2>
+      <p>
+        The app may provide device-supported equalizer, bass boost,
+        virtualizer or related audio controls. Availability and behavior can
+        vary by Android device, chipset, audio output and system
+        implementation.
+      </p>
+      <p>
+        You are responsible for safe volume levels and for avoiding audio
+        settings that may damage hearing, speakers or connected equipment.
+        IDOLZ MEDIA does not guarantee identical audio effects on every device.
+      </p>
+
+      <h2>6. Private Media Vault and PIN Security</h2>
+      <p>
+        The private media vault uses Android Keystore-backed AES-GCM encryption
+        for imported files. The vault PIN is stored as a salted, high-work-factor
+        PBKDF2 hash and gates the vault interface.
+      </p>
+      <p>
+        The PIN does not derive or replace the Android Keystore encryption key.
+        It is not a guarantee against a compromised, rooted or otherwise
+        unauthorized device. Temporary decrypted files may be created in
+        application cache for playback or export and are cleaned on a
+        best-effort basis.
+      </p>
+      <p>
+        Keep your PIN and device credentials private. Do not rely on the vault
+        as a replacement for backups or for legally required secure storage.
+        If you forget your PIN or lose access to your device, IDOLZ MEDIA may
+        not be able to recover encrypted vault files.
+      </p>
+
+      <h2>7. Device Security and Backups</h2>
+      <p>
+        You are responsible for maintaining your device's security,
+        operating-system updates, screen lock, permissions and backups.
+        You should keep separate backups of important media and settings.
+      </p>
+      <p>
+        Clearing app data, uninstalling the app, resetting the device,
+        changing device security or losing access to Android Keystore data can
+        remove or prevent access to local app data or encrypted vault files.
+      </p>
+
+      <h2>8. Privacy and Personal Data</h2>
+      <p>
+        Your use of the app is also governed by the
+        <a href="https://professorfaisal02-glitch.github.io/Idolz-Media/">IDOLZ MEDIA Privacy Policy</a>.
+        The Privacy Policy explains the app's local data handling, permissions,
+        storage, security and deletion behavior.
+      </p>
+      <p>
+        The app is designed to process local media and settings on your device.
+        It does not require an account and does not send your media to IDOLZ
+        MEDIA. Third-party services, if introduced in a future version, will
+        be described in an updated Privacy Policy.
+      </p>
+
+      <h2>9. App Availability, Updates and Changes</h2>
+      <p>
+        IDOLZ MEDIA may add, change, remove or suspend features to improve
+        security, compatibility or functionality. Updates may be required for
+        continued use or for compatibility with newer Android versions.
+      </p>
+      <p>
+        The app is provided on an "as available" basis. IDOLZ MEDIA does not
+        guarantee uninterrupted availability, permanent feature availability
+        or compatibility with every device, media format or Android release.
+      </p>
+
+      <h2>10. Intellectual Property</h2>
+      <p>
+        IDOLZ MEDIA PLAYER, including its name, branding, original interface,
+        source code, graphics, artwork and other original content, is owned by
+        IDOLZ MEDIA or its licensors and is protected by applicable intellectual
+        property laws.
+      </p>
+      <p>
+        You receive only a limited, non-exclusive, non-transferable and
+        revocable right to use the app for its intended purpose. You may not:
+      </p>
+      <ul>
+        <li>Sell, sublicense, lease or distribute the app without authorization.</li>
+        <li>Copy or modify the app's original branding or source materials.</li>
+        <li>Remove copyright, trademark or proprietary notices.</li>
+        <li>Create unauthorized derivative works or misleading copies.</li>
+      </ul>
+
+      <h2>11. Disclaimer of Warranties</h2>
+      <p>
+        To the maximum extent permitted by applicable law, the app is provided
+        "as is" and "as available," without warranties of any kind, whether
+        express, implied or statutory. IDOLZ MEDIA does not warrant that the
+        app will be error-free, uninterrupted, secure or compatible with every
+        device or media file.
+      </p>
+      <p>
+        Nothing in these Terms excludes a warranty or consumer right that
+        cannot legally be excluded.
+      </p>
+
+      <h2>12. Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, IDOLZ MEDIA will not
+        be liable for indirect, incidental, special, consequential or punitive
+        damages, or for loss of data, media, revenue, profits or business
+        opportunity arising from your use of or inability to use the app.
+      </p>
+      <p>
+        Where liability cannot legally be excluded, it will be limited to the
+        minimum extent permitted by law. Mandatory consumer protections in your
+        jurisdiction remain unaffected.
+      </p>
+
+      <h2>13. Suspension or Discontinuation</h2>
+      <p>
+        IDOLZ MEDIA may suspend or discontinue all or part of the app where
+        reasonably necessary for security, legal compliance, abuse prevention,
+        technical maintenance or product changes.
+      </p>
+      <p>
+        You may stop using the app at any time by uninstalling it and clearing
+        app data if you wish to remove local app data.
+      </p>
+
+      <h2>14. Applicable Law and Disputes</h2>
+      <p>
+        These Terms are intended to apply to the extent permitted by the laws
+        of your jurisdiction. Mandatory consumer protection, data protection
+        and other non-waivable rights in your country or region remain in effect.
+      </p>
+      <p>
+        Before starting formal proceedings, please contact IDOLZ MEDIA and
+        allow a reasonable opportunity to resolve the issue. Where a dispute
+        cannot be resolved informally, it will be handled in the competent
+        court or dispute forum required by applicable law.
+      </p>
+
+      <h2>15. Changes to These Terms</h2>
+      <p>
+        IDOLZ MEDIA may update these Terms when the app, legal requirements or
+        operating practices change. The effective date will be updated when a
+        revised version is published.
+      </p>
+      <p>
+        Continued use after an update becomes effective constitutes acceptance
+        of the revised Terms where permitted by law. If you do not agree, stop
+        using the app.
+      </p>
+
+      <h2>16. Contact and Support</h2>
+      <p>
+        For questions, support or legal requests relating to IDOLZ MEDIA
+        PLAYER, contact IDOLZ MEDIA using one of the options below.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span>Email</span>
+          <a href="mailto:faisalkarma246@gmail.com">faisalkarma246@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <span>WhatsApp</span>
+          <a href="https://wa.me/233206490647">+233 20 649 0647</a>
+        </div>
+      </div>
+
+      <h2>17. Severability and Entire Agreement</h2>
+      <p>
+        If a provision of these Terms cannot be enforced, the remaining
+        provisions will continue to apply to the extent permitted by law.
+        These Terms and the Privacy Policy contain the applicable terms for the
+        app, except for any additional terms required by a platform or law.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 IDOLZ MEDIA. Terms of Service for IDOLZ MEDIA PLAYER.
+  </footer>
+</body>
+</html>
